@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rampage Trainer — RE9",
+  title: "Rampage Trainer — RE4",
   description: "Modern, minimal site for Rampage Trainer preview releases, downloads, and changelogs.",
 }
 
