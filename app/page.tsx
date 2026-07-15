@@ -45,8 +45,8 @@ export default function Home() {
             <div className="grid gap-4">
               <div className="flex items-center justify-between">
                 <div className="space-y-1">
-                  <div className="font-medium">Resident Evil Requiem</div>
-                  <div className="text-muted-foreground">Build 1.3.1.0</div>
+                  <div className="font-medium">Resident Evil 4</div>
+                  <div className="text-muted-foreground">Build 1.5.9.0</div>
                 </div>
                 <Badge className="bg-emerald-600 hover:bg-emerald-600">Supported</Badge>
               </div>
@@ -59,7 +59,7 @@ export default function Home() {
             </p>
             <div className="flex flex-wrap gap-3">
               <Link
-                href="https://github.com/rampage-trainer/gta4/releases/latest/download/Rampage.zip"
+                href="https://github.com/rampage-trainer/re4/releases/latest/download/Rampage.zip"
                 className="inline-flex items-center gap-2 rounded-md bg-primary text-primary-foreground px-4 py-2 text-sm font-medium hover:bg-primary/90"
               >
                 <Download className="size-4" /> Download Preview
