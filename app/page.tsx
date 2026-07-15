@@ -64,6 +64,12 @@ export default function Home() {
               >
                 <Download className="size-4" /> Download Preview
               </Link>
+              <Link
+                href="https://github.com/praydog/REFramework-nightly/releases"
+                className="inline-flex items-center gap-2 rounded-md bg-primary text-primary-foreground px-4 py-2 text-sm font-medium hover:bg-primary/90"
+              >
+                <Download className="size-4" /> Download REFramework
+              </Link>
             </div>
           </div>
         </div>
@@ -78,7 +84,7 @@ export default function Home() {
             <li>Download the ZIP File</li>
             <li>Extract the ZIP File</li>
             <li>
-              Copy <code>RampageFiles</code> and <code>Rampage.asi</code> into your Plugins Folder of REFramework
+              Copy <code>RampageFiles</code> and <code>RampageRE4.dll</code> into your Plugins Folder of REFramework
             </li>
           </ol>
           <p className="text-xs text-muted-foreground">
