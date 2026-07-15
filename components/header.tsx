@@ -19,7 +19,7 @@ export function Header() {
             />
             <span className="font-semibold tracking-tight">Rampage Trainer</span>
             <span aria-hidden className="text-muted-foreground">•</span>
-            <span className="text-sm text-muted-foreground">Resident Evil Requiem</span>
+            <span className="text-sm text-muted-foreground">Resident Evil 4</span>
           </Link>
         </div>
 
